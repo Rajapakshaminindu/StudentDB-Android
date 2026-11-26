@@ -8,7 +8,7 @@
 
 A modern Android application demonstrating user authentication and local SQLite database connectivity using **Kotlin** and **Jetpack Compose**. This app showcases best practices for mobile app development with a clean UI and robust database management.
 
- Features....
+ ##Features
 
 - **User Authentication**
   - User registration with validation
