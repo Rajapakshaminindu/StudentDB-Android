@@ -89,7 +89,7 @@ app/
 | password | TEXT | Hashed password |
 | phone | TEXT | Contact number |
 
-## Getting Started 🚀
+ Getting Started 🚀
 
 ### Prerequisites
 
